@@ -1,0 +1,6 @@
+{
+  "name": "KendaliRepo",
+  "description": "Ruang kerja untuk menelusuri, mengedit, meninjau diff, dan mengirim perubahan kode langsung ke repositori GitHub Anda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
